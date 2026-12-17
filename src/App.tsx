@@ -225,7 +225,7 @@ export function App() {
                       </div>
                       <div className="pos-field">
                         <span>{t.posMock.itemLabel}</span>
-                        <strong>HP ProBook 440 G8 — 16GB</strong>
+                        <strong>{lang === 'ar' ? 'شاشة مكتبية 27 بوصة IPS' : '27-inch IPS Office Monitor'}</strong>
                       </div>
                       <div className="pos-field">
                         <span>{t.posMock.payLabel}</span>
@@ -244,22 +244,22 @@ export function App() {
                       </thead>
                       <tbody>
                         <tr>
-                          <td>HP ProBook 440 G8 Core i5 16GB</td>
+                          <td>{lang === 'ar' ? 'شاشة مكتبية 27 بوصة IPS' : '27-inch IPS Office Monitor'}</td>
                           <td>1</td>
-                          <td>135.000</td>
-                          <td><strong>135.000</strong></td>
+                          <td>85.000</td>
+                          <td><strong>85.000</strong></td>
                         </tr>
                         <tr>
                           <td>{t.posMock.line2}</td>
                           <td>1</td>
-                          <td>14.500</td>
-                          <td><strong>14.500</strong></td>
+                          <td>15.000</td>
+                          <td><strong>15.000</strong></td>
                         </tr>
                         <tr>
                           <td>{t.posMock.line3}</td>
                           <td>1</td>
-                          <td>4.500</td>
-                          <td><strong>4.500</strong></td>
+                          <td>20.000</td>
+                          <td><strong>20.000</strong></td>
                         </tr>
                       </tbody>
                     </table>
@@ -279,7 +279,7 @@ export function App() {
                       <div className="pos-total">
                         <span>{t.posMock.grandLabel}</span>
                         <strong>
-                          154.000 <small>{t.posMock.cur}</small>
+                          120.000 <small>{t.posMock.cur}</small>
                         </strong>
                       </div>
                     </div>
@@ -303,22 +303,22 @@ export function App() {
                       </thead>
                       <tbody>
                         <tr>
-                          <td>Dell Latitude 7410 i7 16GB</td>
-                          <td>110.000</td>
-                          <td>145.000</td>
-                          <td><span className="badge-ok">6</span></td>
+                          <td>{lang === 'ar' ? 'شاشة مكتبية 27 بوصة IPS' : '27-inch IPS Office Monitor'}</td>
+                          <td>62.000</td>
+                          <td>85.000</td>
+                          <td><span className="badge-ok">12</span></td>
                         </tr>
                         <tr>
-                          <td>HP LaserJet Pro M404dn</td>
-                          <td>68.000</td>
-                          <td>92.000</td>
-                          <td><span className="badge-ok">4</span></td>
+                          <td>{lang === 'ar' ? 'طابعة إيصالات حرارية 80mm' : '80mm Thermal Receipt Printer'}</td>
+                          <td>24.000</td>
+                          <td>36.000</td>
+                          <td><span className="badge-ok">8</span></td>
                         </tr>
                         <tr>
-                          <td>SSD 512GB M.2 NVMe</td>
-                          <td>10.000</td>
-                          <td>14.500</td>
-                          <td><span className="badge-ok">18</span></td>
+                          <td>{lang === 'ar' ? 'قارئ باركود USB سريع' : 'USB Barcode Scanner'}</td>
+                          <td>12.000</td>
+                          <td>20.000</td>
+                          <td><span className="badge-ok">15</span></td>
                         </tr>
                       </tbody>
                     </table>
@@ -368,7 +368,7 @@ export function App() {
                       <div className="mini-inv-top">
                         <div>
                           <strong>{t.invMock.title}</strong>
-                          <small>INV-0314 • 2026-12-17</small>
+                          <small>INV-1042 • 2026-12-17</small>
                         </div>
                         <div className="mini-inv-shop">
                           <img src="./assets/logo.jpeg" alt="" width={28} height={28} />
@@ -377,12 +377,12 @@ export function App() {
                       </div>
                       <div className="mini-inv-body">
                         <div className="mini-inv-row">
-                          <span>HP ProBook 440 G8 Core i5</span>
-                          <strong>135.000</strong>
+                          <span>{lang === 'ar' ? 'شاشة مكتبية 27 بوصة IPS + ملحقات' : '27-inch IPS Office Monitor + Accessories'}</span>
+                          <strong>120.000</strong>
                         </div>
                         <div className="mini-inv-words">
-                          <div>فقط مائة وخمسة وثلاثون ريالاً عُمانياً لا غير</div>
-                          <small>OMR One Hundred Thirty-Five Only</small>
+                          <div>فقط مائة وعشرون ريالاً عُمانياً لا غير</div>
+                          <small>OMR One Hundred Twenty Only</small>
                         </div>
                       </div>
                       <div className="mini-inv-foot">
