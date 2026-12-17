@@ -41,5 +41,5 @@ export function buildWhatsAppUrl(plan: PlanKey, lang: Lang, currency: CurrencyCo
     },
   };
 
-  return `https://wa.me/${WASLA_CONFIG.whatsappNumber}?text=${encodeURIComponent(messages[lang][plan])}`;
+  return `https://api.whatsapp.com/send?phone=${WASLA_CONFIG.whatsappNumber}&text=${encodeURIComponent(messages[lang][plan])}`;
 }
